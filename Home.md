@@ -9,3 +9,5 @@ Feel free to add your ideas to this list or add your name after one if you are i
 * Intro to lambda calculus, and why it matters. ([@jolod](https://github.com/jolod))
 * Workshop on abstraction: We all use it and perhaps even praise or curse it, but can we even agree on a definition? ([@jolod](https://github.com/jolod))
 * Thoughts on how to write more maintainable Clojure code. ([@jolod](https://github.com/jolod))
+* How to (not) translate SOLID to FP. ([@jolod](https://github.com/jolod))
+* Why FP makes testing a pleasure instead of a pain. ([@jolod](https://github.com/jolod))
